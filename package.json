@@ -1,0 +1,43 @@
+{
+  "name": "pulse-yoast-seo-rest-updater",
+  "version": "2.0.0",
+  "description": "A WordPress plugin that extends the WordPress REST API to include Yoast SEO metadata, making it easier to access and update SEO information programmatically during post creation and updates.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "package": "npm run build && node scripts/package.js",
+    "clean": "rimraf builds/*",
+    "version:patch": "node scripts/version.js patch",
+    "version:minor": "node scripts/version.js minor",
+    "version:major": "node scripts/version.js major",
+    "version:set": "node scripts/version.js set",
+    "release": "npm run version:patch && npm run package"
+  },
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "yoast",
+    "seo",
+    "rest-api",
+    "api",
+    "headless",
+    "meta"
+  ],
+  "author": "Pulse Daily Fantasy",
+  "license": "GPL-2.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/yoast-seo-rest-api-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/yoast-seo-rest-api-bridge/issues"
+  },
+  "homepage": "https://github.com/yourusername/yoast-seo-rest-api-bridge#readme",
+  "devDependencies": {
+    "archiver": "^6.0.1",
+    "rimraf": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

@@ -1,0 +1,61 @@
+# Copyright (C) 2024 Your Name
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Yoast SEO REST API Bridge 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/yourusername/yoast-seo-rest-api-bridge/issues\n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: includes/class-plugin.php:67
+msgid "Settings"
+msgstr ""
+
+#: includes/class-api-controller.php:89
+msgid "Post not found."
+msgstr ""
+
+#: includes/class-api-controller.php:108
+msgid "Unique identifier for the post."
+msgstr ""
+
+#: includes/class-api-controller.php:115
+msgid "The title for the post."
+msgstr ""
+
+#: includes/class-api-controller.php:122
+msgid "An alphanumeric identifier for the post unique to its type."
+msgstr ""
+
+#: includes/class-api-controller.php:129
+msgid "The SEO title for the post."
+msgstr ""
+
+#: includes/class-api-controller.php:136
+msgid "The meta description for the post."
+msgstr ""
+
+#: includes/class-api-controller.php:143
+msgid "The focus keyword for the post."
+msgstr ""
+
+#: includes/class-api-controller.php:150
+msgid "The readability score for the post."
+msgstr ""
+
+#: includes/class-api-controller.php:157
+msgid "The SEO score for the post."
+msgstr ""
+
+#: includes/class-api-controller.php:164
+msgid "The social media image for the post."
+msgstr ""
+
+#: includes/class-api-controller.php:171
+msgid "The canonical URL for the post."
+msgstr ""
